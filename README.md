@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Sai Kiran 👋
 
-<!--
-**saikirangoudravula/saikirangoudravula** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer into distributed systems and event-driven pipelines.
 
-Here are some ideas to get you started:
+I lead backend engineering on [Trussi.ai](https://trussi.ai) - an AI-powered CRM and revenue-operations platform for roofing contractors, live with 50+ companies. Day to day that means:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• a public REST API platform - OpenAPI docs, hashed API keys, per-key rate limiting
+• a webhook delivery system - retries, exponential backoff, dead-letter queues, HMAC-signed payloads
+• integrations with QuickBooks, DocuSign, Google Calendar, and supplier catalogs
+• the unglamorous work that keeps multi-tenant SaaS boring: idempotency, caching, observability
+
+**Stack:** TypeScript/Node.js · Next.js · MongoDB · AWS (ECS, Lambda, SES, S3, SNS) · Redis · React Native
+
+Most of my commits live in a private org, so this profile is quieter than my terminal. I write about what I actually run in production on [LinkedIn](https://www.linkedin.com/in/sai-kiran-goud-ravula).
+
+📫 saikirangoud2901@gmail.com
